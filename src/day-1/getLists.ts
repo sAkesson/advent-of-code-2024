@@ -1,9 +1,7 @@
-import * as fs from 'fs';
-import * as path from 'path';
+import { getInput } from '../util/getInput';
 
 export const getLists = () => {
-    const inputFilePath = path.resolve(__dirname, 'input.txt');
-    const input = fs.readFileSync(inputFilePath, 'utf-8');
+    const input = getInput(__dirname);
 
     const inputArray = input.split('\n').map(line => line.split(' ').filter(item => item !== ''));
 

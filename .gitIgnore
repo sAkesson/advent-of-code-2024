@@ -1,2 +1,4 @@
 **/input.txt
 node_modules
+.env
+**/debug.log
